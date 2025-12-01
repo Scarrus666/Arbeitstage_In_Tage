@@ -1,0 +1,3 @@
+([('main',
+   '/Users/scarrus/Documents/Projects/Arbeitstage in Tage/dist/main',
+   'EXECUTABLE')],)

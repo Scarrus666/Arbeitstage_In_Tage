@@ -1,0 +1,9 @@
+// Build and install app
+pyinstaller --noconfirm --windowed --onefile main.py
+
+// Run in environment
+source venv/bin/activate
+python3 main.py
+
+// Deactivate environment
+deactivate
